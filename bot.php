@@ -10,7 +10,7 @@ define('WELCOME_IMAGE_URL', '');
 
 // Yahan apni NUMERIC Telegram User ID daalein (sirf numbers)
 define('ADMIN_ID', 8447852036);
-define('LOG_CHAT', 0);
+define('LOG_CHAT', 8679118370);
 define('DATA_DIR', __DIR__ . '/data');
 define('PROXIES_FILE', DATA_DIR . '/proxies.txt');
 define('PROXY_LOGIN_LOG_FILE', 'proxy_login_log.json');
