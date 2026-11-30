@@ -25,8 +25,8 @@ define('SITE_REFER_URL', 'https://www.lotus365.bio');
 define('PAGE_SIZE', 100);
 define('MAX_DEVICES_PER_RUN', 0); // 0 = UNLIMITED
 define('BATCH_SIZE', 80);
-define('OTP_WAVE_SIZE', 12); // Har wave me ~10-15 (12) numbers par OTP bhejte hi agla wave + pichle wave ka OTP/register parallel
-define('OTP_SEND_BATCH_SIZE', 12);
+define('OTP_WAVE_SIZE', 50); // Har wave me ~10-15 (50) numbers par OTP bhejte hi agla wave + pichle wave ka OTP/register parallel
+define('OTP_SEND_BATCH_SIZE', 50);
 define('POST_OTP_WAIT_SECONDS', 4);
 define('OTP_POLL_SECONDS', 45);
 define('CPASS_CONCURRENCY', 50);
