@@ -4,7 +4,7 @@
  * Permanent Script (OTP Sending -> OTP Sent -> Success + Deferred Reject at End + Fast Live Updates)
  */
 
-define('BOT_TOKEN', '9113726778:AAHJ38CwA5Yj_7krsN__9z-T24cl0brdOUI');
+define('BOT_TOKEN', '9113726778:AAHXnZaSt006ZT9zIo6f4xGWd7rgXQ1NE40');
 define('API_BASE', 'https://api.telegram.org/bot' . BOT_TOKEN . '/');
 define('WELCOME_IMAGE_URL', '');
 
