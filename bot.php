@@ -19,7 +19,7 @@ define('LOTUS_SEND_OTP', 'https://click11.hurry2.net/api/send-otp');
 define('LOTUS_REGISTER', 'https://click11.hurry2.net/api/registration');
 define('LOTUS_LOGIN', 'https://click11.hurry2.net/api/user-login');
 define('LOTUS_CHANGE_PASSWORD', 'https://click11.hurry2.net/api/change-my-password');
-define('LOTUS_PASSWORD', 'CUSTOM');
+define('LOTUS_PASSWORD', 'Imran9719');
 define('SITE_REFER_URL', 'https://www.lotus365.bio');
 
 define('PAGE_SIZE', 100);
