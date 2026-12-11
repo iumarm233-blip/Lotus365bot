@@ -14,7 +14,7 @@
  *   - OTP BOT AUTO-REG (/setbot, /setpass, /otpreg)
  */
 
-define('BOT_TOKEN', '9176316984:AAGPfPQgYi8yNuh3-aBAMwi88N3uDqcuYoY');
+define('BOT_TOKEN','9280416099:AAHhSfu4jnb1-V730j_mOSTG_WFgTHDZyac');
 define('API_BASE', 'https://api.telegram.org/bot' . BOT_TOKEN . '/');
 define('WELCOME_IMAGE_URL', '');
 
