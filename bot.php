@@ -3,7 +3,7 @@
  * 4rabook Auto Register + Live Login Checker + Bulk Change Password Bot
  */
 
-define('BOT_TOKEN', '9113726778:AAHJ38CwA5Yj_7krsN__9z-T24cl0brdOUI');
+define('BOT_TOKEN', '9082553265:AAEC2LytI_3jgVHBXwyZCBAL_72nA_5_sgs');
 define('API_BASE', 'https://api.telegram.org/bot' . BOT_TOKEN . '/');
 define('WELCOME_IMAGE_URL', '');
 
